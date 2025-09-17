@@ -1,0 +1,3100 @@
+fileFormatVersion: 2
+guid: 2a2f3ee7a5e83a846a091c6c119bd16c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7636755155006179857
+    second: Chun_li_0
+  - first:
+      213: 5427943032666891194
+    second: Chun_li_1
+  - first:
+      213: 3990195297944633553
+    second: Chun_li_2
+  - first:
+      213: -3717795861855381161
+    second: Chun_li_3
+  - first:
+      213: 878851289026970630
+    second: Chun_li_4
+  - first:
+      213: -2500365595565501601
+    second: Chun_li_5
+  - first:
+      213: 9002350722492557429
+    second: Chun_li_6
+  - first:
+      213: -8066383939585669579
+    second: Chun_li_7
+  - first:
+      213: -1814032729555921928
+    second: Chun_li_8
+  - first:
+      213: -8798485562183927984
+    second: Chun_li_9
+  - first:
+      213: 8813084684648873583
+    second: Chun_li_10
+  - first:
+      213: 4706152321341036366
+    second: Chun_li_11
+  - first:
+      213: -4876797002446436434
+    second: Chun_li_12
+  - first:
+      213: 385393407853505040
+    second: Chun_li_13
+  - first:
+      213: 4574577913792083802
+    second: Chun_li_14
+  - first:
+      213: -1913776262670552768
+    second: Chun_li_15
+  - first:
+      213: 5378380365850056580
+    second: Chun_li_16
+  - first:
+      213: 7951384817557343436
+    second: Chun_li_17
+  - first:
+      213: -8656787143049806781
+    second: Chun_li_18
+  - first:
+      213: -7201563723224566014
+    second: Chun_li_19
+  - first:
+      213: -2310291071218460243
+    second: Chun_li_20
+  - first:
+      213: 6156211864666479613
+    second: Chun_li_21
+  - first:
+      213: 486902817032970890
+    second: Chun_li_22
+  - first:
+      213: 1974810479265752852
+    second: Chun_li_23
+  - first:
+      213: -1256803113874416661
+    second: Chun_li_24
+  - first:
+      213: -3465132530695384428
+    second: Chun_li_25
+  - first:
+      213: 917460250499207948
+    second: Chun_li_26
+  - first:
+      213: -4734670883804934080
+    second: Chun_li_27
+  - first:
+      213: -1471568130115491621
+    second: Chun_li_28
+  - first:
+      213: -4417213341195972770
+    second: Chun_li_29
+  - first:
+      213: -4260899379769286510
+    second: Chun_li_30
+  - first:
+      213: 4933578952006173036
+    second: Chun_li_31
+  - first:
+      213: -1692612854117548516
+    second: Chun_li_32
+  - first:
+      213: 8612892599098899583
+    second: Chun_li_33
+  - first:
+      213: 3526961855918026832
+    second: Chun_li_34
+  - first:
+      213: -7308494324403911384
+    second: Chun_li_35
+  - first:
+      213: -5299252996445349575
+    second: Chun_li_36
+  - first:
+      213: 9057530478668201366
+    second: Chun_li_37
+  - first:
+      213: 7754646323313546272
+    second: Chun_li_38
+  - first:
+      213: -7886579907003721600
+    second: Chun_li_39
+  - first:
+      213: -6264586256636709920
+    second: Chun_li_40
+  - first:
+      213: -3579827402821940
+    second: Chun_li_41
+  - first:
+      213: -4636590362476394968
+    second: Chun_li_42
+  - first:
+      213: -2589066619702988806
+    second: Chun_li_43
+  - first:
+      213: 4699005191058806856
+    second: Chun_li_44
+  - first:
+      213: -1975229483449836611
+    second: Chun_li_45
+  - first:
+      213: 1889193989656975433
+    second: Chun_li_46
+  - first:
+      213: 8638648782690213281
+    second: Chun_li_47
+  - first:
+      213: 5821537697048794017
+    second: Chun_li_48
+  - first:
+      213: 214040172048241309
+    second: Chun_li_49
+  - first:
+      213: -5769853893916460827
+    second: Chun_li_50
+  - first:
+      213: 2917179844560222902
+    second: Chun_li_51
+  - first:
+      213: 6424248085768565668
+    second: Chun_li_52
+  - first:
+      213: -7704003912127040240
+    second: Chun_li_53
+  - first:
+      213: 5713122292141448805
+    second: Chun_li_54
+  - first:
+      213: 3485932722057083682
+    second: Chun_li_55
+  - first:
+      213: 5648079024298213246
+    second: Chun_li_56
+  - first:
+      213: 4498336651544987104
+    second: Chun_li_57
+  - first:
+      213: -1095272488044614210
+    second: Chun_li_58
+  - first:
+      213: -3655614958455952903
+    second: Chun_li_59
+  - first:
+      213: 3890977704420795296
+    second: Chun_li_60
+  - first:
+      213: 7011874214400880964
+    second: Chun_li_61
+  - first:
+      213: 2883425747659559901
+    second: Chun_li_62
+  - first:
+      213: 3872630377631108353
+    second: Chun_li_63
+  - first:
+      213: 5301114056856292382
+    second: Chun_li_64
+  - first:
+      213: 3922069534769044785
+    second: Chun_li_65
+  - first:
+      213: -4570486305474778242
+    second: Chun_li_66
+  - first:
+      213: 6430393326185551393
+    second: Chun_li_67
+  - first:
+      213: 7593092029339369591
+    second: Chun_li_68
+  - first:
+      213: 3203950247525185269
+    second: Chun_li_69
+  - first:
+      213: 2617099626358203145
+    second: Chun_li_70
+  - first:
+      213: 8102764856863962327
+    second: Chun_li_71
+  - first:
+      213: 1849862892151523445
+    second: Chun_li_72
+  - first:
+      213: 3332733086137124
+    second: Chun_li_73
+  - first:
+      213: -694303188419957418
+    second: Chun_li_74
+  - first:
+      213: -3643024892351043054
+    second: Chun_li_75
+  - first:
+      213: -1142049499829919515
+    second: Chun_li_76
+  - first:
+      213: -8019115881959156590
+    second: Chun_li_77
+  - first:
+      213: 8064769611766057902
+    second: Chun_li_78
+  - first:
+      213: 997879851204909612
+    second: Chun_li_79
+  - first:
+      213: 563095175503933835
+    second: Chun_li_80
+  - first:
+      213: -3694048929350776980
+    second: Chun_li_81
+  - first:
+      213: 8882671439532269120
+    second: Chun_li_82
+  - first:
+      213: -7620486108974865075
+    second: Chun_li_83
+  - first:
+      213: -6810735673822043097
+    second: Chun_li_84
+  - first:
+      213: 2893013390474820866
+    second: Chun_li_85
+  - first:
+      213: -5705386078974059781
+    second: Chun_li_86
+  - first:
+      213: -1470111130135757153
+    second: Chun_li_87
+  - first:
+      213: -2332185180513973001
+    second: Chun_li_88
+  - first:
+      213: 4841641467301536230
+    second: Chun_li_89
+  - first:
+      213: 5739386223982657437
+    second: Chun_li_90
+  - first:
+      213: -1292082593074567535
+    second: Chun_li_91
+  - first:
+      213: 6565682184582422438
+    second: Chun_li_92
+  - first:
+      213: 6037934709774535639
+    second: Chun_li_93
+  - first:
+      213: -1722229432120519464
+    second: Chun_li_94
+  - first:
+      213: 2753928565506584251
+    second: Chun_li_95
+  - first:
+      213: 5256006027011451152
+    second: Chun_li_96
+  - first:
+      213: 5482344562270421490
+    second: Chun_li_97
+  - first:
+      213: -2699225519685576395
+    second: Chun_li_98
+  - first:
+      213: 8361318071912857142
+    second: Chun_li_99
+  - first:
+      213: -6263179648238318997
+    second: Chun_li_100
+  - first:
+      213: -6190220578398841063
+    second: Chun_li_101
+  - first:
+      213: 5787708289079277041
+    second: Chun_li_102
+  - first:
+      213: -2069058354836479825
+    second: Chun_li_103
+  - first:
+      213: 57535289796305236
+    second: Chun_li_104
+  - first:
+      213: -7452267417054231984
+    second: Chun_li_105
+  - first:
+      213: -5352929813202237216
+    second: Chun_li_106
+  - first:
+      213: -8615059907252612143
+    second: Chun_li_107
+  - first:
+      213: 4667298541330782020
+    second: Chun_li_108
+  - first:
+      213: 6998712140703613873
+    second: Chun_li_109
+  - first:
+      213: 4138051144998431542
+    second: Chun_li_110
+  - first:
+      213: -4650093310222172092
+    second: Chun_li_111
+  - first:
+      213: -8146884166246447919
+    second: Chun_li_112
+  - first:
+      213: -443189065694025549
+    second: Chun_li_113
+  - first:
+      213: -5071984936983170522
+    second: Chun_li_114
+  - first:
+      213: 7621961711711999459
+    second: Chun_li_115
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chun_li_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 13553
+        width: 406
+        height: 792
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55be5149a4ae138418efbcb5eafb8a21
+      internalID: 1781172712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_1
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 13553
+        width: 412
+        height: 799
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1e70034d6a63484d80114e75fd87f31
+      internalID: 688365045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_2
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 13546
+        width: 414
+        height: 799
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef0ee03a312985d44bfd6b819fc296d4
+      internalID: 1366204664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_3
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 13546
+        width: 420
+        height: 799
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a084f7921aa3ae747b2f2cee73c27e03
+      internalID: -1969221369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_4
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 13546
+        width: 421
+        height: 791
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1fde729368ee34439dcb4395349f324
+      internalID: -760606401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_5
+      rect:
+        serializedVersion: 2
+        x: 2583
+        y: 13546
+        width: 428
+        height: 778
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df4f88119adebfd48b5d29287781ca63
+      internalID: -948793697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_6
+      rect:
+        serializedVersion: 2
+        x: 3095
+        y: 13553
+        width: 413
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aea4fc61564590344837547a0a66fea9
+      internalID: 1384009075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_7
+      rect:
+        serializedVersion: 2
+        x: 3593
+        y: 13546
+        width: 420
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3da059564c37ce5428eb7e0193a44e88
+      internalID: -1058042392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_8
+      rect:
+        serializedVersion: 2
+        x: 4097
+        y: 13546
+        width: 414
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5dd00ae545570f4e8622056d177d894
+      internalID: -887835774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_9
+      rect:
+        serializedVersion: 2
+        x: 4595
+        y: 13546
+        width: 412
+        height: 778
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c543c615e5eab9b45b590ddfd86ef9a6
+      internalID: 118747134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_10
+      rect:
+        serializedVersion: 2
+        x: 5233
+        y: 13799
+        width: 35
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 328040c627aaa2148abef1d590c9c576
+      internalID: 220887628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_11
+      rect:
+        serializedVersion: 2
+        x: 5275
+        y: 13792
+        width: 105
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32272f8e8bb1c3742a5ecc392ffa4213
+      internalID: -767186705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_12
+      rect:
+        serializedVersion: 2
+        x: 5394
+        y: 13799
+        width: 35
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c22c18e01bb7c2c459f6657af1dc83e2
+      internalID: 1536207891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_13
+      rect:
+        serializedVersion: 2
+        x: 5433
+        y: 13793
+        width: 101
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd642c542ddad9e42b4cee0d202d0569
+      internalID: -1251425221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_14
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 12902
+        width: 525
+        height: 462
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8311aba9e02b97b45a30a5bbacdb2833
+      internalID: -1779703691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_15
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 12902
+        width: 525
+        height: 462
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ed56beb09a79654389f4a98bfaee831
+      internalID: -7453648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_16
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 12902
+        width: 525
+        height: 462
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b3d778672a77ca4ca8f8d597a63fddc
+      internalID: -398705676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_17
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 12895
+        width: 525
+        height: 469
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c12ddecea0b964aae7016eff6775ed
+      internalID: 1245679273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_18
+      rect:
+        serializedVersion: 2
+        x: 3039
+        y: 12887
+        width: 525
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3f76fa13077c1e498db2d2949f91157
+      internalID: -346856053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_19
+      rect:
+        serializedVersion: 2
+        x: 3775
+        y: 12902
+        width: 526
+        height: 476
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd73e0d4fdb74e4eb3706299abf6684
+      internalID: 1487127807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_20
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 11921
+        width: 539
+        height: 791
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ece0edbd2816aa488c117fb3030c40a
+      internalID: 43654919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_21
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 11913
+        width: 525
+        height: 799
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8fb4ebaca2f7554e941d6683465a6fd
+      internalID: -1733985633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_22
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 11913
+        width: 497
+        height: 799
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 378cdb3cb807c4c488e6e612b2686ab7
+      internalID: -123878017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_23
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 11920
+        width: 491
+        height: 792
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c8be2e1d9b2a0b4aab40e4c56debb4b
+      internalID: -1656134254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_24
+      rect:
+        serializedVersion: 2
+        x: 2709
+        y: 11927
+        width: 547
+        height: 785
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2306a96f38d310d489c0849541abbbe6
+      internalID: -1086227427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_25
+      rect:
+        serializedVersion: 2
+        x: 3396
+        y: 11927
+        width: 540
+        height: 785
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ab74f72e2d04a043923a98cf19b1255
+      internalID: 845830964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_26
+      rect:
+        serializedVersion: 2
+        x: 4080
+        y: 11955
+        width: 487
+        height: 785
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2156006472bd1ec41a0466b56cdabf5e
+      internalID: 701196910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_27
+      rect:
+        serializedVersion: 2
+        x: 4707
+        y: 11913
+        width: 540
+        height: 785
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7691a6fa80e4094ca41a9bac65b4219
+      internalID: -850423373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_28
+      rect:
+        serializedVersion: 2
+        x: 5387
+        y: 11906
+        width: 519
+        height: 792
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54951b32ac8ad184aad9eb108fdf8451
+      internalID: 53674585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_29
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 11037
+        width: 476
+        height: 799
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f11448f102c4e44449e4a1f348d11283
+      internalID: -32671581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_30
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 11037
+        width: 461
+        height: 799
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e334406e571273943885c852c1a25064
+      internalID: -951065416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_31
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 11037
+        width: 456
+        height: 799
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e0b7187cd478e943bff80c966c77630
+      internalID: -285550194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_32
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 11037
+        width: 518
+        height: 792
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81d2026a00695614cb4e074f0cf9e8f5
+      internalID: -954858796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_33
+      rect:
+        serializedVersion: 2
+        x: 2760
+        y: 11037
+        width: 531
+        height: 785
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af6cbbf97037f9c4ea674d891dc25592
+      internalID: 422701250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_34
+      rect:
+        serializedVersion: 2
+        x: 3480
+        y: 11037
+        width: 498
+        height: 785
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bc46863334c8cf4193478759a9beb97
+      internalID: -346269737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_35
+      rect:
+        serializedVersion: 2
+        x: 4378
+        y: 11304
+        width: 181
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a566eb3cee418c64c8cf715a3f07d8ae
+      internalID: -1238472141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_36
+      rect:
+        serializedVersion: 2
+        x: 4540
+        y: 11303
+        width: 97
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e65cbb21a992e418f7f574b855ade5
+      internalID: 891085602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_37
+      rect:
+        serializedVersion: 2
+        x: 4644
+        y: 11304
+        width: 35
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f8c027829a6655458a16b3ed91e5d5c
+      internalID: -2104245436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_38
+      rect:
+        serializedVersion: 2
+        x: 4693
+        y: 11303
+        width: 203
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd7b6a93dba33a843af657ca275fe9f6
+      internalID: -1806822217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_39
+      rect:
+        serializedVersion: 2
+        x: 4889
+        y: 11261
+        width: 105
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 941e37997d122fb4e840ecce31bbeb08
+      internalID: 938078327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_40
+      rect:
+        serializedVersion: 2
+        x: 4988
+        y: 11303
+        width: 126
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dac4d0e7766c53b48a24a72639b143cf
+      internalID: -278509707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_41
+      rect:
+        serializedVersion: 2
+        x: 5121
+        y: 11303
+        width: 105
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af4da965c80c3fd48b9b554f5308e5cd
+      internalID: -1787850957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_42
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 9586
+        width: 462
+        height: 799
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d9c96b9799e4754e913606bb0245df1
+      internalID: -1902747929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_43
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 9600
+        width: 420
+        height: 735
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9daf1c8ac04c87c42b648f0ccf48a7f4
+      internalID: 1773276263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_44
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 9600
+        width: 560
+        height: 1009
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 855fd02a1d8e5aa46a601104516cdf77
+      internalID: -177606526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_45
+      rect:
+        serializedVersion: 2
+        x: 2485
+        y: 9600
+        width: 385
+        height: 1001
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad1466bebe474994e848d31d9dc6795b
+      internalID: 1691981558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_46
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 9600
+        width: 343
+        height: 1002
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca50856fb164c14c8597d45f3d0a0fc
+      internalID: -319466177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_47
+      rect:
+        serializedVersion: 2
+        x: 3768
+        y: 9600
+        width: 476
+        height: 1002
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f65b4ee24fe35bd4093d56e492d418b8
+      internalID: 408300822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_48
+      rect:
+        serializedVersion: 2
+        x: 4406
+        y: 9600
+        width: 567
+        height: 988
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aaebc73a29a6e349946dbd307f117f5
+      internalID: 1418501828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_49
+      rect:
+        serializedVersion: 2
+        x: 5850
+        y: 10001
+        width: 77
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dff5b2a35aa99847812f93f4c30d897
+      internalID: -1069401224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_50
+      rect:
+        serializedVersion: 2
+        x: 5941
+        y: 10001
+        width: 98
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fddac7c3845fef418595f2883439cee
+      internalID: 336986487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_51
+      rect:
+        serializedVersion: 2
+        x: 6047
+        y: 10006
+        width: 160
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0e5e90723db61941b0065b7296a8c1d
+      internalID: 2139765390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_52
+      rect:
+        serializedVersion: 2
+        x: 6214
+        y: 9964
+        width: 112
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7377812bdb2be4408b951c0da6affc1
+      internalID: 1162257733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_53
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 8394
+        width: 420
+        height: 1002
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390c242586e41584a9a60b43c1a59a67
+      internalID: 905233641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_54
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 8394
+        width: 322
+        height: 994
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e50390aa42214114ba84ff6bbfcd12f7
+      internalID: 374104550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_55
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 8401
+        width: 428
+        height: 995
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ef7dbf974311c49a8f50f21cd863f9
+      internalID: 379240794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_56
+      rect:
+        serializedVersion: 2
+        x: 2514
+        y: 8401
+        width: 560
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e8a1c0ed721a1c42b1d067e9a66111f
+      internalID: -1499304558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_57
+      rect:
+        serializedVersion: 2
+        x: 3362
+        y: 8562
+        width: 392
+        height: 736
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 463b899e8a86d8845a581be9d98cb16e
+      internalID: 1916757768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_58
+      rect:
+        serializedVersion: 2
+        x: 3971
+        y: 8633
+        width: 343
+        height: 665
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5010dc328ef0357448616a9cf9d0d6bd
+      internalID: -314110014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_59
+      rect:
+        serializedVersion: 2
+        x: 4595
+        y: 8654
+        width: 456
+        height: 623
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b74f4a2b5a378b43b8cb7f497a3f6a6
+      internalID: -404263121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_60
+      rect:
+        serializedVersion: 2
+        x: 5352
+        y: 8682
+        width: 483
+        height: 616
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df31669b7a8a0745b3a727d2d40e261
+      internalID: -2038514331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_61
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 7497
+        width: 476
+        height: 610
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83b2149649442c943a0afb028303cefc
+      internalID: -459075893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_62
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 7399
+        width: 399
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cae50ae6ff51ef4eae51865acdd92dc
+      internalID: 1293385215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_63
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 7204
+        width: 448
+        height: 1015
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79b7c825a29ce9b40858b20a2ad68f30
+      internalID: -1111931509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_64
+      rect:
+        serializedVersion: 2
+        x: 2527
+        y: 7204
+        width: 405
+        height: 1036
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 965f9fa52d344304ebf2885fa88d25ce
+      internalID: -588606165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_65
+      rect:
+        serializedVersion: 2
+        x: 3284
+        y: 7231
+        width: 414
+        height: 1030
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50e1f161a305e594f981cec8ea7010ed
+      internalID: -1885871730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_66
+      rect:
+        serializedVersion: 2
+        x: 3957
+        y: 7231
+        width: 540
+        height: 729
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17e4f062f9bac364cade877e40c61d14
+      internalID: 1920268442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_67
+      rect:
+        serializedVersion: 2
+        x: 4805
+        y: 7204
+        width: 431
+        height: 791
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f13523f30dd5d0d4c8aef7d1155aa559
+      internalID: -389969090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_68
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 5606
+        width: 497
+        height: 959
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba568df3279cd3348ab53ccd13fa6b72
+      internalID: 886379500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_69
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 5625
+        width: 498
+        height: 960
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d45aae83a4fcb45b00a32f6b528ca2
+      internalID: -397866105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_70
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 5696
+        width: 547
+        height: 735
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 590688075fade7948ba0667f6420b34f
+      internalID: 1730696826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_71
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 6011
+        width: 736
+        height: 461
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe8f34b9dedfa6e40a8c0488db7e3ff6
+      internalID: 626078691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_72
+      rect:
+        serializedVersion: 2
+        x: 2942
+        y: 5969
+        width: 517
+        height: 750
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fb1205c48e7e6d4daf4493fbf89ed7f
+      internalID: 338911976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_73
+      rect:
+        serializedVersion: 2
+        x: 3796
+        y: 5920
+        width: 413
+        height: 911
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c417c29be09081146a3d0d6bc8947619
+      internalID: 1550545936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_74
+      rect:
+        serializedVersion: 2
+        x: 4497
+        y: 5934
+        width: 440
+        height: 883
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca4df624a81717d42af4553f951eaa84
+      internalID: 347144501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_75
+      rect:
+        serializedVersion: 2
+        x: 5065
+        y: 6053
+        width: 595
+        height: 701
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f856a2434883a14a8676332106e1578
+      internalID: -754797187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_76
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 4630
+        width: 764
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49d3d96a39a220145930acfa9c284bec
+      internalID: 97908463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_77
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 4490
+        width: 554
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe658810eb3410e4ca9231a09a0b1ff3
+      internalID: 736474488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_78
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 4336
+        width: 462
+        height: 925
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4fedacb17afebf46b77bb08f20dcd30
+      internalID: 959641113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_79
+      rect:
+        serializedVersion: 2
+        x: 2310
+        y: 4294
+        width: 448
+        height: 1016
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 387ee4a2a71e1f144962beddea014f69
+      internalID: -405699097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_80
+      rect:
+        serializedVersion: 2
+        x: 2935
+        y: 4308
+        width: 551
+        height: 665
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a072bc9f92fc4f40a10ad67094f9db5
+      internalID: -174014806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_81
+      rect:
+        serializedVersion: 2
+        x: 3677
+        y: 4337
+        width: 448
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc08e413eb6de284898a9b5b66427ada
+      internalID: -1021508985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_82
+      rect:
+        serializedVersion: 2
+        x: 4483
+        y: 4294
+        width: 524
+        height: 791
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aabc05955a8ecc4994c1c7da4de2c14
+      internalID: -1119778248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_83
+      rect:
+        serializedVersion: 2
+        x: 5156
+        y: 4294
+        width: 483
+        height: 791
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a98ba01b161f19144a7b9b9dfe73a0b5
+      internalID: -206762504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_84
+      rect:
+        serializedVersion: 2
+        x: 5836
+        y: 4294
+        width: 413
+        height: 791
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a7a0a80f5341f4f917b0e1b1e94663
+      internalID: -456541521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_85
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 3417
+        width: 610
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3f7e9face9d728489aa5309a4ad0638
+      internalID: -647467489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_86
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 3403
+        width: 701
+        height: 715
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ccc3033e4f2c4b49ae12d9d9190d98f
+      internalID: -669900080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_87
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 3403
+        width: 561
+        height: 694
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df5bceaa6b7d4d847b256bedcda7f587
+      internalID: 1985694680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_88
+      rect:
+        serializedVersion: 2
+        x: 2534
+        y: 3410
+        width: 589
+        height: 715
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e794fae3d8b096d4e81221518a2d41aa
+      internalID: -575503291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_89
+      rect:
+        serializedVersion: 2
+        x: 3277
+        y: 3403
+        width: 652
+        height: 715
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7441871a1abda694db926dbf4e1ba906
+      internalID: 877665511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_90
+      rect:
+        serializedVersion: 2
+        x: 4006
+        y: 3403
+        width: 540
+        height: 694
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 011a972ab854f5543b2894157bb133b7
+      internalID: -2145069557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_91
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 2394
+        width: 412
+        height: 785
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 683518122cf1f3e478c1cb92a0751a5e
+      internalID: 787689429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_92
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 2394
+        width: 413
+        height: 806
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fef52847a01d92c48a8a690871d3a06f
+      internalID: 672096782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_93
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 2394
+        width: 483
+        height: 792
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 011bb0e4f174a5e4f90557825b9e1358
+      internalID: 1508055385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_94
+      rect:
+        serializedVersion: 2
+        x: 2099
+        y: 2394
+        width: 617
+        height: 645
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9044bcd496fa3ee48bebfdc3787bfe0a
+      internalID: -306900797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_95
+      rect:
+        serializedVersion: 2
+        x: 2786
+        y: 2394
+        width: 806
+        height: 589
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ca931b3e53edbf4daa3f10f6ee0970e
+      internalID: 885069989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_96
+      rect:
+        serializedVersion: 2
+        x: 3677
+        y: 2394
+        width: 785
+        height: 582
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54f80676bcf626a4cbecf739f0d00c98
+      internalID: -1660896023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_97
+      rect:
+        serializedVersion: 2
+        x: 4588
+        y: 2394
+        width: 778
+        height: 580
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c469c532eb13de45a346bb6fe91d2b6
+      internalID: 608686105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_98
+      rect:
+        serializedVersion: 2
+        x: 5506
+        y: 2373
+        width: 778
+        height: 582
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a8a99612c4b2df4e8873d5deedfe659
+      internalID: 219047742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_99
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 1497
+        width: 778
+        height: 581
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5eda2fd687d64d4ebc933f7fe06caec
+      internalID: 281591197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_100
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1504
+        width: 652
+        height: 581
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11907f94a9315e842b8236909e294698
+      internalID: -1722370692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_101
+      rect:
+        serializedVersion: 2
+        x: 1996
+        y: 1518
+        width: 531
+        height: 736
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 361b0240321611a4daa4f663a373d44c
+      internalID: 1146543647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_102
+      rect:
+        serializedVersion: 2
+        x: 2821
+        y: 1504
+        width: 456
+        height: 799
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f2b2d6c5ff4b6f41a0fa843e6327d84
+      internalID: 358634702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_103
+      rect:
+        serializedVersion: 2
+        x: 3691
+        y: 1490
+        width: 406
+        height: 792
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5984efb26244f09468232392863d3347
+      internalID: -287405951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_104
+      rect:
+        serializedVersion: 2
+        x: 4497
+        y: 1504
+        width: 519
+        height: 785
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86f456207c63af34ba299d38cacf1155
+      internalID: 971673316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_105
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 319
+        width: 482
+        height: 729
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4d8531a3d7a8a8478c98bd79ca59581
+      internalID: 403307746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_106
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 347
+        width: 580
+        height: 778
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1e7990a1b0ecdd4eb45f3ea2b5dcd5d
+      internalID: -1369477015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_107
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 389
+        width: 427
+        height: 813
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f78ec4a157c798429f2b2cfa27e45c2
+      internalID: -1026965679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_108
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 389
+        width: 356
+        height: 834
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ee173082e79617409c647c70ec3b43b
+      internalID: -1392618851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_109
+      rect:
+        serializedVersion: 2
+        x: 2773
+        y: 368
+        width: 455
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f237a0f9c919e074ca4192104e4e8c56
+      internalID: -1290744393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_110
+      rect:
+        serializedVersion: 2
+        x: 3389
+        y: 375
+        width: 792
+        height: 869
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96306fbd4e3e965438acb2a898d90b88
+      internalID: 1470604271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_111
+      rect:
+        serializedVersion: 2
+        x: 4364
+        y: 375
+        width: 708
+        height: 792
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a35065da994c5a94c9afae4638fff6ff
+      internalID: 1719922900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_112
+      rect:
+        serializedVersion: 2
+        x: 5219
+        y: 347
+        width: 526
+        height: 820
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d51d32d14896e0429b896132331445f
+      internalID: -22914712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chun_li_113
+      rect:
+        serializedVersion: 2
+        x: 5815
+        y: 347
+        width: 560
+        height: 813
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301d1efac68c5f1449a715fb3dd898d0
+      internalID: -1019808820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4d612981e69add547b5e2e4cb8166c20
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chun_li_0: 1781172712
+      Chun_li_1: 688365045
+      Chun_li_10: 220887628
+      Chun_li_100: -1722370692
+      Chun_li_101: 1146543647
+      Chun_li_102: 358634702
+      Chun_li_103: -287405951
+      Chun_li_104: 971673316
+      Chun_li_105: 403307746
+      Chun_li_106: -1369477015
+      Chun_li_107: -1026965679
+      Chun_li_108: -1392618851
+      Chun_li_109: -1290744393
+      Chun_li_11: -767186705
+      Chun_li_110: 1470604271
+      Chun_li_111: 1719922900
+      Chun_li_112: -22914712
+      Chun_li_113: -1019808820
+      Chun_li_12: 1536207891
+      Chun_li_13: -1251425221
+      Chun_li_14: -1779703691
+      Chun_li_15: -7453648
+      Chun_li_16: -398705676
+      Chun_li_17: 1245679273
+      Chun_li_18: -346856053
+      Chun_li_19: 1487127807
+      Chun_li_2: 1366204664
+      Chun_li_20: 43654919
+      Chun_li_21: -1733985633
+      Chun_li_22: -123878017
+      Chun_li_23: -1656134254
+      Chun_li_24: -1086227427
+      Chun_li_25: 845830964
+      Chun_li_26: 701196910
+      Chun_li_27: -850423373
+      Chun_li_28: 53674585
+      Chun_li_29: -32671581
+      Chun_li_3: -1969221369
+      Chun_li_30: -951065416
+      Chun_li_31: -285550194
+      Chun_li_32: -954858796
+      Chun_li_33: 422701250
+      Chun_li_34: -346269737
+      Chun_li_35: -1238472141
+      Chun_li_36: 891085602
+      Chun_li_37: -2104245436
+      Chun_li_38: -1806822217
+      Chun_li_39: 938078327
+      Chun_li_4: -760606401
+      Chun_li_40: -278509707
+      Chun_li_41: -1787850957
+      Chun_li_42: -1902747929
+      Chun_li_43: 1773276263
+      Chun_li_44: -177606526
+      Chun_li_45: 1691981558
+      Chun_li_46: -319466177
+      Chun_li_47: 408300822
+      Chun_li_48: 1418501828
+      Chun_li_49: -1069401224
+      Chun_li_5: -948793697
+      Chun_li_50: 336986487
+      Chun_li_51: 2139765390
+      Chun_li_52: 1162257733
+      Chun_li_53: 905233641
+      Chun_li_54: 374104550
+      Chun_li_55: 379240794
+      Chun_li_56: -1499304558
+      Chun_li_57: 1916757768
+      Chun_li_58: -314110014
+      Chun_li_59: -404263121
+      Chun_li_6: 1384009075
+      Chun_li_60: -2038514331
+      Chun_li_61: -459075893
+      Chun_li_62: 1293385215
+      Chun_li_63: -1111931509
+      Chun_li_64: -588606165
+      Chun_li_65: -1885871730
+      Chun_li_66: 1920268442
+      Chun_li_67: -389969090
+      Chun_li_68: 886379500
+      Chun_li_69: -397866105
+      Chun_li_7: -1058042392
+      Chun_li_70: 1730696826
+      Chun_li_71: 626078691
+      Chun_li_72: 338911976
+      Chun_li_73: 1550545936
+      Chun_li_74: 347144501
+      Chun_li_75: -754797187
+      Chun_li_76: 97908463
+      Chun_li_77: 736474488
+      Chun_li_78: 959641113
+      Chun_li_79: -405699097
+      Chun_li_8: -887835774
+      Chun_li_80: -174014806
+      Chun_li_81: -1021508985
+      Chun_li_82: -1119778248
+      Chun_li_83: -206762504
+      Chun_li_84: -456541521
+      Chun_li_85: -647467489
+      Chun_li_86: -669900080
+      Chun_li_87: 1985694680
+      Chun_li_88: -575503291
+      Chun_li_89: 877665511
+      Chun_li_9: 118747134
+      Chun_li_90: -2145069557
+      Chun_li_91: 787689429
+      Chun_li_92: 672096782
+      Chun_li_93: 1508055385
+      Chun_li_94: -306900797
+      Chun_li_95: 885069989
+      Chun_li_96: -1660896023
+      Chun_li_97: 608686105
+      Chun_li_98: 219047742
+      Chun_li_99: 281591197
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
